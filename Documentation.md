@@ -6,6 +6,47 @@ Welcome to the yfiles-jupyter-graphs documentation!
 
 ## class GraphWidget
 
+Inherits from [ipywidgets.DOMWidget](https://github.com/jupyter-widgets/ipywidgets/blob/master/python/ipywidgets/ipywidgets/widgets/domwidget.py)
+
+**The main widget class.**
+
+To be used in jupyter-notebook or jupyter-lab.
+
+#### Example
+
+```
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: w
+Out[3]: ...
+```
+
+See notebooks for more examples.
+
+#### Notes
+
+Nodes and edges properties should be constructed recursively with basic python types otherwise {de-}serializers will fail.
+
+#### References
+
+[ipywidget docs](https://ipywidgets.readthedocs.io/en/stable/index.html)\
+[ipywidgets styling docs](https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html)\
+[ipywidgets layout class](https://github.com/jupyter-widgets/ipywidgets/blob/master/python/ipywidgets/ipywidgets/widgets/widget_layout.py)\
+[ipywidgets docs custom serialization](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Low%20Level.html#Custom-serialization-and-de-serialization-on-the-JavaScript-side)
+
+### def **\_\_init\_\_**(widget_layout = None, overview_enabled = None, context_start_with = ''):
+
+&nbsp; GraphWidget constructor.
+
+#### Parameters
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| widget_layout | ipywidgets.Layout, optional | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
+| overview_enabled | bool, optional | Enable graph overview component. Default behaviour depends on cell width. |
+| context_start_with | str, optional | Specify context tab name to start with that tab opened. Default behaviour is open with *About* dialog. Use *None* to start with closed sidebar. Available are *Neighborhood*, *Data*, *Search* and *About*. |
+
+
 # Graph Importers
 
 ## class GraphToolsGraphImporter
