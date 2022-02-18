@@ -39,7 +39,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 &nbsp; GraphWidget constructor.
 
 #### &nbsp;  Parameters
-
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | widget_layout | ipywidgets.Layout, optional | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
@@ -53,7 +52,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 &nbsp; This function acts as an alias for using GraphWidget.nodes property e.g. w.nodes == w.get_nodes().\
 &nbsp; This is motivated by the problems of providing docstrings for traitlets.
 
-&nbsp; Returns
+#### &nbsp; Returns
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
