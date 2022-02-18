@@ -133,7 +133,7 @@ In [3]: w.set_edges([
 
 &nbsp; **All edges specific mappings will be applied.**
 
-&nbsp; Parameters
+#### &nbsp; Parameters
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | directed | bool | Whether the graph is interpreted as directed. |
