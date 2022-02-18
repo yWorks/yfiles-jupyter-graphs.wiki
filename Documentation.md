@@ -14,7 +14,7 @@ To be used in jupyter-notebook or jupyter-lab.
 
 #### Example
 
-```
+```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
 In [3]: w
@@ -85,8 +85,8 @@ def set_nodes(nodes)
 | ----------- | ----------- | ----------- |
 | nodes | typing.List[typing.Dict] | Each node should have the keys id: int and properties: typing.Dict. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
-#### Examples
-```
+#### Example
+```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
 In [3]: w.set_nodes([
@@ -132,8 +132,8 @@ def set_edges(edges)
 | ----------- | ----------- | ----------- |
 | edges | typing.List[typing.Dict] | Each edge should have the keys id: int, start: int, end:int and properties: typing.Dict. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
-#### Examples
-```
+#### Example
+```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
 In [3]: w.set_edges([
