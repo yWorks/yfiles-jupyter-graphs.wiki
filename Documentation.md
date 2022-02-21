@@ -44,6 +44,7 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 <p>
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `widget_layout` | `ipywidgets.Layout` (optional) | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
@@ -60,10 +61,12 @@ def get_nodes()
 <p>
 
 **Notes**
+
 This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
 This is motivated by the problems of providing docstrings for traitlets.
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
@@ -80,11 +83,13 @@ def set_nodes(nodes)
 **All node specific mappings will be applied.**
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nodes` | `typing.List[typing.Dict]` | Each node should have the keys `id: int` and `properties: typing.Dict`. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
 **Example**
+
 ```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
@@ -94,6 +99,7 @@ In [3]: w.set_nodes([
         ])
 ```
 **Notes**
+
 This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
 This is motivated by the problems of providing docstrings for traitlets.
 </p>
@@ -107,10 +113,12 @@ def get_edges()
 <p>
 
 **Notes**
+
 This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
 This is motivated by the problems of providing docstrings for traitlets.
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edges` | `typing.List[typing.Dict]` | Each edge has the keys `id: int`, `start: int`, `end: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) edge mappings for details. |
@@ -125,12 +133,15 @@ def set_edges(edges)
 <p>
 
 **All edges specific mappings will be applied.**
+
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edges` | `typing.List[typing.Dict]` | Each edge should have the keys `id: int`, `start: int`, `end:int` and `properties: typing.Dict`. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
 **Example**
+
 ```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
@@ -139,6 +150,7 @@ In [3]: w.set_edges([
         ])
 ```
 **Notes**
+
 This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
 This is motivated by the problems of providing docstrings for traitlets.
 </p>
@@ -151,11 +163,13 @@ def get_directed()
 </summary>
 <p>
 
-#### Notes
+**Notes**
+
 This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is true.\
 This is motivated by the problems of providing docstrings for traitlets.
 
-#### Returns
+**Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `directed` | `bool` | Whether the graph is interpreted as directed. |
@@ -171,12 +185,14 @@ def set_directed(directed)
 
 **All edges specific mappings will be applied.**
 
-#### Parameters
+**Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `directed` | `bool` | Whether the graph is interpreted as directed. |
 
-#### Notes
+**Notes**
+
 This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.\
 This is motivated by the problems of providing docstrings for traitlets.
 </p>
