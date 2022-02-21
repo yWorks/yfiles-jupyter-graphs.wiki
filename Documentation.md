@@ -198,6 +198,141 @@ This is motivated by the problems of providing docstrings for traitlets.
 </p>
 </details>
 
+<details>
+<summary><code>
+def default_element_label_mapping(index, element)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
+</summary>
+<p>
+
+The default label mapping for graph elements.
+
+Element (dict) should have key properties which itself should be a dict.\
+Then one of the following values (in descending priority) is used as label:
+- properties["label"]
+- properties["yf_label"]
+- index
+
+**Parameters**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in corresponding nodes or edges list. |
+| element | typing.Dict | Can be both node or edge. |
+
+**Notes**
+
+This is the default value for the {node|edge}_label_mapping property.\
+Can be 'overwritten' by setting the {node|edge}_label_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_element_label_mapping(index: int, element: typing.Dict):
+         ...
+In [4]: w.set_{node|edge}_label_mapping(custom_element_label_mapping)
+```
+
+**Returns**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| label| str | The node or edge label. |
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_node_label_mapping(index, node)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for nodes.
+</summary>
+<p>
+
+**See default element label mapping.**
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_edge_label_mapping(index, edge)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for edges.
+</summary>
+<p>
+
+**See default element label mapping.**
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_element_property_mapping(index, element)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
+</summary>
+<p>
+
+Simply selects the properties value of element dictionary.
+
+**Parameters**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in corresponding nodes or edges list. |
+| element | typing.Dict | Can be both node or edge. |
+
+**Notes**
+
+This is the default value for the {node|edge}_property_mapping property.\
+Can be 'overwritten' by setting the {node|edge}_property_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_element_property_mapping(index: int, element: typing.Dict):
+         ...
+In [4]: w.set_{node|edge}_property_mapping(custom_element_property_mapping)
+```
+
+**Returns**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| properties | typing.Dict | The node or edge properties. |
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_node_property_mapping(index, node)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for nodes.
+</summary>
+<p>
+
+**See default element property mapping.**
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_edge_property_mapping(index, edge)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for edges.
+</summary>
+<p>
+
+**See default element property mapping.**
+</p>
+</details>
 
 # Graph Importers
 
