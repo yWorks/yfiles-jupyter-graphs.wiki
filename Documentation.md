@@ -269,6 +269,8 @@ def default_edge_label_mapping(index, edge)
 </p>
 </details>
 
+---
+
 <details>
 <summary><code>
 def default_element_property_mapping(index, element)
@@ -331,6 +333,54 @@ def default_edge_property_mapping(index, edge)
 <p>
 
 **See default element property mapping.**
+</p>
+</details>
+
+---
+
+<details>
+<summary><code>
+def default_node_color_mapping(index, node)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for nodes.
+</summary>
+<p>
+
+Provides constant value of '#17bebb' for all nodes.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | |
+| node | typing.Dict | |
+
+**Notes**
+
+This is the default value for the node_color_mapping property.\
+Can be 'overwritten' by setting the node_color_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_node_color_mapping(index: int, node: typing.Dict):
+          ...
+In [4]: w.set_node_color_mapping(custom_node_color_mapping)
+```
+
+**Returns**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| color | str | css color value |
+
+**References**
+
+[css color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
+
+[yFiles docs Fill api](https://docs.yworks.com/yfileshtml/#/api/Fill)
 </p>
 </details>
 
