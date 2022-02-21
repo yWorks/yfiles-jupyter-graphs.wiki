@@ -36,11 +36,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 #### Methods
 
-<details open><summary><h3 style="display: inline">def __init__(widget_layout = None, overview_enabled = None, context_start_with = '')</h3></summary>
-<p>
-
+<details><summary><code>def __init__(widget_layout = None, overview_enabled = None, context_start_with = '')</code>
 <br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; GraphWidget constructor.
+</summary>
+<p>
+
+### GraphWidget constructor
 
 #### Parameters
 | Name | Type | Description |
