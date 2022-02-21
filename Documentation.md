@@ -36,15 +36,14 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 #### Methods
 
-<details><summary><code>def __init__(widget_layout = None, overview_enabled = None, context_start_with = '')</code>
-<br>
+<details><summary><code>
+def __init__(widget_layout = None, overview_enabled = None, context_start_with = '')
+</code><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; GraphWidget constructor.
 </summary>
 <p>
 
-### GraphWidget constructor
-
-#### Parameters
+**Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `widget_layout` | `ipywidgets.Layout` (optional) | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
@@ -60,12 +59,11 @@ def get_nodes()
 </summary>
 <p>
 
-#### Notes
+**Notes**
 This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
 This is motivated by the problems of providing docstrings for traitlets.
 
-#### Returns
-
+**Returns**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
@@ -81,12 +79,12 @@ def set_nodes(nodes)
 
 **All node specific mappings will be applied.**
 
-#### Parameters
+**Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `nodes` | `typing.List[typing.Dict]` | Each node should have the keys `id: int` and `properties: typing.Dict`. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
-#### Example
+**Example**
 ```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
@@ -95,7 +93,7 @@ In [3]: w.set_nodes([
             {'id': 1, 'properties': {'label': 'This is a second node.'}}
         ])
 ```
-#### Notes
+**Notes**
 This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
 This is motivated by the problems of providing docstrings for traitlets.
 </p>
@@ -108,11 +106,11 @@ def get_edges()
 </summary>
 <p>
 
-#### Notes
+**Notes**
 This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
 This is motivated by the problems of providing docstrings for traitlets.
 
-#### Returns
+**Returns**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edges` | `typing.List[typing.Dict]` | Each edge has the keys `id: int`, `start: int`, `end: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) edge mappings for details. |
@@ -127,13 +125,12 @@ def set_edges(edges)
 <p>
 
 **All edges specific mappings will be applied.**
-
-#### Parameters
+**Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edges` | `typing.List[typing.Dict]` | Each edge should have the keys `id: int`, `start: int`, `end:int` and `properties: typing.Dict`. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
 
-#### Example
+**Example**
 ```Python
 In [1]: from yfiles_jupyter_graphs import GraphWidget
 In [2]: w = GraphWidget()
@@ -141,7 +138,7 @@ In [3]: w.set_edges([
             {'id': 0, 'start': 0, 'end': 1, 'properties': {'label': 'edge between first and second node'}}
         ])
 ```
-#### Notes
+**Notes**
 This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
 This is motivated by the problems of providing docstrings for traitlets.
 </p>
