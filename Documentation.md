@@ -184,6 +184,112 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><code>node_label_mapping: callable</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_node_label_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node label mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, `default_node_label_mapping` is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_label_mapping` | `callable` | A function that produces node labels. |
+> </p>
+&nbsp;
+
+> **`def set_node_label_mapping(node_label_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node label mapping property.
+> <p>
+> 
+> **All nodes specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_label_mapping` | `callable` | A function that produces node labels. It should have the same signature as `default_node_label_mapping` e.g. take in an index and node dictionary and return a string.|
+> 
+> **Example**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_label_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_label_mapping(custom_node_label_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_node_label_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the name property.
+> <p>
+> 
+> Remove a custom node label mapping.
+> 
+> **All remaining nodes specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
+<details><summary><code>edge_label_mapping: callable</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_edge_label_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge label mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, `default_edge_label_mapping` is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_label_mapping` | `callable` |  A function that produces edge labels.|
+> </p>
+&nbsp;
+
+> **`def set_edge_label_mapping(edge_label_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge label mapping property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_label_mapping` | `callable` | A function that produces edge labels. It should have the same signature as `default_edge_label_mapping` e.g. take in an index and edge dictionary and return a string. |
+> 
+> **Example**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_edge_label_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_edge_label_mapping(custom_edge_label_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_edge_label_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge label mapping property.
+> <p>
+> 
+> Remove a custom edge label mapping.
+> 
+> **All remaining edges specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
