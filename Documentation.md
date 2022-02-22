@@ -269,8 +269,6 @@ def default_edge_label_mapping(index, edge)
 </p>
 </details>
 
----
-
 <details>
 <summary><code>
 def default_element_property_mapping(index, element)
@@ -321,6 +319,7 @@ def default_node_property_mapping(index, node)
 <p>
 
 **See default element property mapping.**
+
 </p>
 </details>
 
@@ -333,10 +332,9 @@ def default_edge_property_mapping(index, edge)
 <p>
 
 **See default element property mapping.**
+
 </p>
 </details>
-
----
 
 <details>
 <summary><code>
@@ -351,7 +349,7 @@ Provides constant value of '#17bebb' for all nodes.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | |
+| index | int | Position in nodes list. |
 | node | typing.Dict | |
 
 **Notes**
@@ -381,6 +379,54 @@ In [4]: w.set_node_color_mapping(custom_node_color_mapping)
 [css color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
 
 [yFiles docs Fill api](https://docs.yworks.com/yfileshtml/#/api/Fill)
+
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_edge_color_mapping(index, edge)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for edges.
+</summary>
+<p>
+
+Provides constant value of '#094c4b' for all edges.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in edges list. |
+| edge | typing.Dict | |
+
+**Notes**
+
+This is the default value for the edge_color_mapping property.\
+Can be 'overwritten' by setting the edge_color_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_edge_color_mapping(index: int, edge: typing.Dict):
+         ...
+In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
+```
+
+**Returns**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| color | str | css color value |
+
+**References**
+
+[css color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)
+
+[yFiles docs Fill api](https://docs.yworks.com/yfileshtml/#/api/Fill)
+
 </p>
 </details>
 
