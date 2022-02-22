@@ -508,6 +508,45 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 </p>
 </details>
 
+<details>
+<summary><code>
+def default_directed_mapping(index, edge)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default directed mapping for edges.
+</summary>
+<p>
+
+Uses the graph wide directed attribute for all edges.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in edges list. |
+| edge | typing.Dict | |
+
+**Notes**
+
+This is the default value for the directed_mapping property.\
+Can be 'overwritten' by setting the directed_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_directed_mapping(index: int, edge: typing.Dict):
+         ...
+In [4]: w.set_directed_mapping(custom_directed_mapping)
+```
+
+**Returns**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| directed | bool | Whether the edge is directed or not. |
+</p>
+</details>
+
 # Graph Importers
 
 ## class GraphToolsGraphImporter
