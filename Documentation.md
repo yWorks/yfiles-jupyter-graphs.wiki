@@ -34,6 +34,62 @@ Nodes and edges properties should be constructed recursively with basic python t
 [ipywidgets layout class](https://github.com/jupyter-widgets/ipywidgets/blob/master/python/ipywidgets/ipywidgets/widgets/widget_layout.py)\
 [ipywidgets docs custom serialization](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Low%20Level.html#Custom-serialization-and-de-serialization-on-the-JavaScript-side)
 
+#### Properties
+
+<details><summary><code>nodes: typing.List[typing.Dict]
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+</summary>
+<p>
+
+> <code>def get_nodes()</code><br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the nodes traitlets property.
+> <p>
+>
+> **Notes**
+>
+> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> 
+> **Returns**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
+> </p>
+> 
+> <code>def set_nodes(nodes)</code><br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the nodes traitlets property.
+> <p>
+> 
+> **All node specific mappings will be applied.**
+> 
+> **Parameters**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `nodes` | `typing.List[typing.Dict]` | Each node should have the keys `id: int` and `properties: typing.Dict`. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
+> 
+> **Example**
+> 
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: w.set_nodes([
+>             {'id': 0, 'properties': {'label': 'Hello World'}},
+>             {'id': 1, 'properties': {'label': 'This is a second node.'}}
+>         ])
+> ```
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> </p>
+> 
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -50,58 +106,6 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 | `widget_layout` | `ipywidgets.Layout` (optional) | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
 | `overview_enabled` | `bool` (optional) | Enable graph overview component. Default behaviour depends on cell width. |
 | `context_start_with` | `str` (optional) | Specify context tab name to start with that tab opened. Default behaviour is open with *About* dialog. Use `None` to start with closed sidebar. Available are *Neighborhood*, *Data*, *Search* and *About*. |
-</p>
-</details>
-
-<details><summary><code>
-def get_nodes()
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the nodes traitlets property.
-</summary>
-<p>
-
-**Notes**
-
-This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
-This is motivated by the problems of providing docstrings for traitlets.
-
-**Returns**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
-</p>
-</details>
-
-<details><summary><code>
-def set_nodes(nodes)
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the nodes traitlets property.
-</summary>
-<p>
-
-**All node specific mappings will be applied.**
-
-**Parameters**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `nodes` | `typing.List[typing.Dict]` | Each node should have the keys `id: int` and `properties: typing.Dict`. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
-
-**Example**
-
-```Python
-In [1]: from yfiles_jupyter_graphs import GraphWidget
-In [2]: w = GraphWidget()
-In [3]: w.set_nodes([
-            {'id': 0, 'properties': {'label': 'Hello World'}},
-            {'id': 1, 'properties': {'label': 'This is a second node.'}}
-        ])
-```
-**Notes**
-
-This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
-This is motivated by the problems of providing docstrings for traitlets.
 </p>
 </details>
 
