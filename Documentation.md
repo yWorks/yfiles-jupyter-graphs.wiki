@@ -42,7 +42,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </summary>
 <p>
 
-> <code>def get_nodes()</code><br>
+> **`def get_nodes()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the nodes traitlets property.
 > <p>
 >
@@ -57,8 +57,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
 > </p>
-> 
-> <code>def set_nodes(nodes)</code><br>
+&nbsp;
+
+> **`def set_nodes(nodes)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the nodes traitlets property.
 > <p>
 > 
@@ -90,6 +91,99 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><code>edges: typing.List[typing.Dict]
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+</summary>
+<p>
+
+> **`def get_edges()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edges traitlets property.
+> <p>
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> 
+> **Returns**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edges` | `typing.List[typing.Dict]` | Each edge has the keys `id: int`, `start: int`, `end: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) edge mappings for details. |
+> </p>
+&nbsp;
+
+> **`def set_edges(edges)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edges traitlets property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edges` | `typing.List[typing.Dict]` | Each edge should have the keys `id: int`, `start: int`, `end:int` and `properties: typing.Dict`. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
+> 
+> **Example**
+> 
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: w.set_edges([
+>             {'id': 0, 'start': 0, 'end': 1, 'properties': {'label': 'edge between first and second node'}}
+>         ])
+> ```
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> </p>
+</details>
+
+<details><summary><code>directed: bool</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flag
+</summary>
+<p>
+
+> **`def get_directed()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the directed traitlets property.
+> <p>
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is true.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> 
+> **Returns**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `directed` | `bool` | Whether the graph is interpreted as directed. |
+> </p>
+&nbsp;
+
+> **`def set_directed(directed)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed traitlets property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> 
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `directed` | `bool` | Whether the graph is interpreted as directed. |
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -109,98 +203,6 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 </p>
 </details>
 
-<details><summary><code>
-def get_edges()
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edges traitlets property.
-</summary>
-<p>
-
-**Notes**
-
-This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
-This is motivated by the problems of providing docstrings for traitlets.
-
-**Returns**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `edges` | `typing.List[typing.Dict]` | Each edge has the keys `id: int`, `start: int`, `end: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) edge mappings for details. |
-</p>
-</details>
-
-<details><summary><code>
-def set_edges(edges)
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edges traitlets property.
-</summary>
-<p>
-
-**All edges specific mappings will be applied.**
-
-**Parameters**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `edges` | `typing.List[typing.Dict]` | Each edge should have the keys `id: int`, `start: int`, `end:int` and `properties: typing.Dict`. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
-
-**Example**
-
-```Python
-In [1]: from yfiles_jupyter_graphs import GraphWidget
-In [2]: w = GraphWidget()
-In [3]: w.set_edges([
-            {'id': 0, 'start': 0, 'end': 1, 'properties': {'label': 'edge between first and second node'}}
-        ])
-```
-**Notes**
-
-This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
-This is motivated by the problems of providing docstrings for traitlets.
-</p>
-</details>
-
-<details><summary><code>
-def get_directed()
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the directed traitlets property.
-</summary>
-<p>
-
-**Notes**
-
-This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is true.\
-This is motivated by the problems of providing docstrings for traitlets.
-
-**Returns**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `directed` | `bool` | Whether the graph is interpreted as directed. |
-</p>
-</details>
-
-<details><summary><code>
-def set_directed(directed)
-</code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed traitlets property.
-</summary>
-<p>
-
-**All edges specific mappings will be applied.**
-
-**Parameters**
-
-| Name | Type | Description |
-| ----------- | ----------- | ----------- |
-| `directed` | `bool` | Whether the graph is interpreted as directed. |
-
-**Notes**
-
-This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.\
-This is motivated by the problems of providing docstrings for traitlets.
-</p>
-</details>
 
 <details>
 <summary><code>
