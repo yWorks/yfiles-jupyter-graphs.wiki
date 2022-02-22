@@ -372,7 +372,7 @@ In [4]: w.set_node_color_mapping(custom_node_color_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| color | str | css color value |
+| color | str | CSS color value. |
 
 **References**
 
@@ -419,7 +419,7 @@ In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| color | str | css color value |
+| color | str | CSS color value. |
 
 **References**
 
@@ -466,6 +466,45 @@ In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | node_scale_factor | float | Positive scale factor. |
+</p>
+</details>
+
+<details>
+<summary><code>
+def default_edge_thickness_factor_mapping(index, edge)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default thickness factor mapping for edges.
+</summary>
+<p>
+
+Provides constant value of 1.0 for all edges.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in edges list. |
+| edge | typing.Dict | |
+
+**Notes**
+
+This is the default value for the edge_thickness_factor_mapping property.\
+Can be 'overwritten' by setting the edge_thickness_factor_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_edge_thickness_factor_mapping(index: int, edge: typing.Dict):
+         ...
+In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping)
+```
+
+**Returns**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| edge_thickness_factor | float | Positive thickness factor. |
 </p>
 </details>
 
