@@ -430,6 +430,45 @@ In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
 </p>
 </details>
 
+<details>
+<summary><code>
+def default_node_scale_factor_mapping(index, node)
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default scale factor mapping for nodes.
+</summary>
+<p>
+
+Provides constant value of 1.0 for all nodes.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| index | int | Position in nodes list. |
+| node | typing.Dict | |
+
+**Notes**
+
+This is the default value for the node_scale_factor_mapping property.\
+Can be 'overwritten' by setting the node_scale_factor_mapping property\
+with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_node_scale_factor_mapping(index: int, node: typing.Dict):
+         ...
+In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
+```
+
+**Returns**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| node_scale_factor | float | Positive scale factor. |
+</p>
+</details>
+
 # Graph Importers
 
 ## class GraphToolsGraphImporter
