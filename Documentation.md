@@ -555,6 +555,55 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="edge_thickness_factor_mapping_property"><code>edge_thickness_factor_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_edge_thickness_factor_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge thickness factor mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_edge_thickness_factor_mapping`](#default_edge_thickness_factor_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. |
+> </p>
+&nbsp;
+
+> **`def set_edge_thickness_factor_mapping(edge_thickness_factor_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge thickness factor mapping property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. It should have the same signature as `default_edge_thickness_factor_mapping` e.g. take in an index and edge dictionary and return a positive float. |
+> 
+> **Examples**
+> ```Python
+> 
+> ```
+> </p>
+&nbsp;
+
+> **`def del_edge_thickness_factor_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge thickness factor mapping property.
+> <p>
+> 
+> Remove a custom edge thickness factor mapping.
+> 
+> **All remaining edges specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -841,9 +890,9 @@ In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_edge_thickness_factor_mapping"><code>
 def default_edge_thickness_factor_mapping(index, edge)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default thickness factor mapping for edges.
 </summary>
 <p>
@@ -858,9 +907,8 @@ Provides constant value of 1.0 for all edges.
 
 **Notes**
 
-This is the default value for the edge_thickness_factor_mapping property.\
-Can be 'overwritten' by setting the edge_thickness_factor_mapping property\
-with a function of the same signature.
+This is the default value for the [`edge_thickness_factor_mapping`](#edge_thickness_factor_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
