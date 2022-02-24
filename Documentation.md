@@ -604,6 +604,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="directed_mapping_property"><code>directed_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_directed_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the directed mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_directed_mapping`](#default_directed_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `directed_mapping` | `callable` | A function that produces edge directions. |
+> </p>
+&nbsp;
+
+> **`def set_directed_mapping(directed_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed mapping property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `directed_mapping` | `callable` | A function that produces edge directions. It should have the same signature as `default_directed_mapping` e.g. take in an index and edge dictionary and return a boolean value. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_directed_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_directed_mapping(custom_directed_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_directed_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the directed mapping property.
+> <p>
+> 
+> Remove a custom directed mapping.
+> 
+> **All remaining edges specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -945,9 +998,8 @@ Uses the graph wide directed attribute for all edges.
 
 **Notes**
 
-This is the default value for the directed_mapping property.\
-Can be 'overwritten' by setting the directed_mapping property\
-with a function of the same signature.
+This is the default value for the [`directed_mapping`](#directed_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
