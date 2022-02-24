@@ -721,7 +721,7 @@ Provides constant value of '#094c4b' for all edges.
 
 **Notes**
 
-This is the default value for the [`edge_color_mapping`](edge_color_mapping_property) property.\
+This is the default value for the [`edge_color_mapping`](#edge_color_mapping_property) property.\
 Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
