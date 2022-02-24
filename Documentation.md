@@ -184,6 +184,55 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+
+<details><summary><a name="graph_layout_property"><code>graph_layout: typing.Dict</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+</summary>
+<p>
+
+> **`def get_graph_layout()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the graph layout traitlet property.
+> <p>
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.graph_layout property\
+> e.g. `w.graph_layout == w.get_graph_layout()` is true.\
+> This is motivated by the problems of providing docstrings for traitlets.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `graph_layout` | `typing.Dict` | Returned dict has keys algorithm: str and options: dict, however options are empty because the algorithms use default settings from yFiles library. |
+> </p>
+&nbsp;
+
+> **`def set_graph_layout(algorithm)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Choose graph layout.
+> <p>
+> 
+> Currently the algorithms use default settings from yFiles library.
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `algorithm` | `str` | Specify graph layout (or edge router) algorithm. Available algorithms are: ["circular", "hierarchic", "organic", "orthogonal", "radial", "tree", "orthogonal_edge_router", "organic_edge_router"] |
+> | `**kwargs` | `dict`, optional | Extra arguments to `algorithm` configuration, currently ignored. |
+> 
+> **Notes**
+> 
+> This function acts as an alias for using GraphWidget.graph_layout property\
+> e.g. `w.graph_layout = {'algorithm': algorithm_string}` has the same effect\
+> as using `w.set_graph_layout(algorithm_string)`.\
+> This is motivated by the problems of providing docstrings for traitlets.\
+> As the name suggests the edge routers change behaviour of edges.\
+> Thus for best results apply one other layout before one of the routers.
+> 
+> See [yFiles docs](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary) for more details about the algorithms.
+> </p>
+</p>
+</details>
+
 <details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
