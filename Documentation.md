@@ -343,6 +343,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="edge_property_mapping_property"><code>edge_property_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_edge_property_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge property mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_edge_property_mapping`](#default_edge_property_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_property_mapping` | `callable` | A function that produces edge properties. |
+> </p>
+&nbsp;
+
+> **`def set_edge_property_mapping(edge_property_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge property mapping property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_property_mapping` | `callable` | A function that produces edge properties. It should have the same signature as `default_edge_property_mapping` e.g. take in an index and edge dictionary and return a dictionary. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_edge_property_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_edge_property_mapping(custom_edge_property_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_edge_property_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge property mapping property.
+> <p>
+> 
+> Remove a custom edge property mapping.
+> 
+> **All remaining edges specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -361,7 +414,6 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 | `context_start_with` | `str` (optional) | Specify context tab name to start with that tab opened. Default behaviour is open with *About* dialog. Use `None` to start with closed sidebar. Available are *Neighborhood*, *Data*, *Search* and *About*. |
 </p>
 </details>
-
 
 <details>
 <summary><a name="default_element_label_mapping"><code>
@@ -452,7 +504,7 @@ Simply selects the properties value of element dictionary.
 
 **Notes**
 
-This is the default value for the {[node](#node_property_mapping_property)|edge}_property_mapping property.\
+This is the default value for the {[node](#node_property_mapping_property)|[edge](#edge_property_mapping_property)}_property_mapping property.\
 Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
@@ -487,14 +539,14 @@ def default_node_property_mapping(index, node)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_edge_property_mapping"><code>
 def default_edge_property_mapping(index, edge)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for edges.
 </summary>
 <p>
 
-**See default element property mapping.**
+**See [`default_element_property_mapping`](#default_element_property_mapping).**
 
 </p>
 </details>
