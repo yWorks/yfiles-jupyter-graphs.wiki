@@ -237,7 +237,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><code>edge_label_mapping: callable</code><br>
+<details><summary><a name="edge_label_mapping_property"><code>edge_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
 <p>
@@ -248,7 +248,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > 
 > **Notes**
 > 
-> If no mapping is explicitly set, `default_edge_label_mapping` is returned.
+> If no mapping is explicitly set, [`default_edge_label_mapping`](#default_edge_label_mapping) is returned.
 > 
 > **Returns**
 > | Name | Type | Description |
@@ -335,7 +335,7 @@ Then one of the following values (in descending priority) is used as label:
 
 **Notes**
 
-This is the default value for the {[node](#node_label_mapping_property)|edge}_label_mapping property.\
+This is the default value for the {[node](#node_label_mapping_property)|[edge](#edge_label_mapping_property)}_label_mapping property.\
 Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
@@ -369,14 +369,14 @@ def default_node_label_mapping(index, node)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_edge_label_mapping"><code>
 def default_edge_label_mapping(index, edge)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for edges.
 </summary>
 <p>
 
-**See default element label mapping.**
+**See [`default_element_label_mapping`](#default_element_label_mapping).**
 </p>
 </details>
 
