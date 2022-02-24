@@ -502,6 +502,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="node_scale_factor_mapping_property"><code>node_scale_factor_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_node_scale_factor_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node scale factor mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_node_scale_factor_mapping`](#default_node_scale_factor_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_scale_factor_mapping` | `callable` | A function that produces node scale factor. |
+> </p>
+&nbsp;
+
+> **`def set_node_scale_factor_mapping(node_scale_factor_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node scale factor mapping property.
+> <p>
+> 
+> **All nodes specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_scale_factor_mapping` | `callable` | A function that produces node scale factors. It should have the same signature as `default_node_scale_factor_mapping` e.g. take in an index and node dictionary and return a positive float. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_scale_factor_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_node_scale_factor_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node scale factor mapping property.
+> <p>
+> 
+> Remove a custom node scale factor mapping.
+> 
+> **All remaining nodes specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -750,9 +803,9 @@ In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_node_scale_factor_mapping"><code>
 def default_node_scale_factor_mapping(index, node)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default scale factor mapping for nodes.
 </summary>
 <p>
@@ -767,9 +820,8 @@ Provides constant value of 1.0 for all nodes.
 
 **Notes**
 
-This is the default value for the node_scale_factor_mapping property.\
-Can be 'overwritten' by setting the node_scale_factor_mapping property\
-with a function of the same signature.
+This is the default value for the [`node_scale_factor_mapping`](#node_scale_factor_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
