@@ -449,6 +449,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="edge_color_mapping_property"><code>edge_color_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_edge_color_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge color mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_edge_color_mapping`](#default_edge_color_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_color_mapping` | `callable` | A function that produces edge colors. |
+> </p>
+&nbsp;
+
+> **`def set_edge_color_mapping(edge_color_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge color mapping property.
+> <p>
+> 
+> **All edges specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `edge_color_mapping` | `callable` | A function that produces edge colors. It should have the same signature as `default_edge_color_mapping` e.g. take in an index and edge dictionary and return a string. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_edge_color_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_edge_color_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge color mapping property.
+> <p>
+> 
+> Remove a custom edge color mapping.
+> 
+> **All remaining edges specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -622,7 +675,7 @@ Provides constant value of '#17bebb' for all nodes.
 
 **Notes**
 
-This is the default value for the [`node_color_mapping_property`](#node_color_mapping_property).\
+This is the default value for the [`node_color_mapping`](#node_color_mapping_property) property.\
 Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
@@ -651,9 +704,9 @@ In [4]: w.set_node_color_mapping(custom_node_color_mapping)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_edge_color_mapping"><code>
 def default_edge_color_mapping(index, edge)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for edges.
 </summary>
 <p>
@@ -668,9 +721,8 @@ Provides constant value of '#094c4b' for all edges.
 
 **Notes**
 
-This is the default value for the edge_color_mapping property.\
-Can be 'overwritten' by setting the edge_color_mapping property\
-with a function of the same signature.
+This is the default value for the [`edge_color_mapping`](edge_color_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
