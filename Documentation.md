@@ -36,8 +36,8 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 #### Properties
 
-<details><summary><code>nodes: typing.List[typing.Dict]
-</code><br>
+<details><summary><a name="nodes_property"><code>nodes: typing.List[typing.Dict]
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
 </summary>
 <p>
@@ -91,8 +91,8 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><code>edges: typing.List[typing.Dict]
-</code><br>
+<details><summary><a name="edges_property"><code>edges: typing.List[typing.Dict]
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
 </summary>
 <p>
@@ -142,7 +142,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > </p>
 </details>
 
-<details><summary><code>directed: bool</code><br>
+<details><summary><a name="directed_property"><code>directed: bool</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flag
 </summary>
 <p>
@@ -676,6 +676,41 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 </p>
 </details>
 
+<details><summary><a name="import_graph_method"><code>
+def import_graph(graph)
+</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Import a graph object defined in an external module.
+</summary>
+<p>
+
+Sets the [`nodes`](#nodes_property), [`edges`](#edges_property) and [`directed`](#directed_property) traitlets properties \
+with information extracted from the graph object. \
+Afterwards all node and edge mappings are applied.\
+See [graph importers](#graph_importers) for object specific transformation details.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| graph | `networkx.{Multi}{Di}Graph \| graph_tool.Graph \| igraph.Graph \| pygraphviz.AGraph` | The graph data structure. |
+
+**Examples**
+```Python
+In [1]: from networkx import florentine_families_graph
+In [2]: from yfiles_jupyter_graphs import GraphWidget
+In [3]: w = GraphWidget()
+In [4]: w.import_graph(florentine_families_graph())
+```
+
+**Notes**
+
+Some graph data structures have special attributes for labels, some don't.\
+Same goes for other graph properties.\
+This method and the underlying transformations should be seen as best effort\
+to provide an easy way to input data into the widget.\
+For more granular control use nodes and edges properties directly.
+</p>
+</details>
+
 <details>
 <summary><a name="default_element_label_mapping"><code>
 def default_element_label_mapping(index, element)
@@ -1018,7 +1053,10 @@ In [4]: w.set_directed_mapping(custom_directed_mapping)
 </p>
 </details>
 
-# Graph Importers
+# <a name="graph_importers">Graph Importers</a>
+
+Used by the [`GraphWidget.import_graph`](#import_graph_method) method.\
+Included here mainly for understanding features rather than showing how to use them directly.
 
 ## class GraphToolsGraphImporter
 
