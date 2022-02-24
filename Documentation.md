@@ -290,6 +290,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="node_property_mapping_property"><code>node_property_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_node_property_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node property mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_node_property_mapping`](#default_node_property_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_property_mapping` | `callable` | A function that produces node properties. |
+> </p>
+&nbsp;
+
+> **`def set_node_property_mapping(node_property_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node property mapping property.
+> <p>
+> 
+> **All nodes specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_property_mapping` | `callable` | A function that produces node properties. It should have the same signature as `default_node_property_mapping` e.g. take in an index and node dictionary and return a dictionary. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_property_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_property_mapping(custom_node_property_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_name()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the _ property.
+> <p>
+> 
+> Remove a custom _ mapping.
+> 
+> **All remaining _ specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -381,9 +434,9 @@ def default_edge_label_mapping(index, edge)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_element_property_mapping"><code>
 def default_element_property_mapping(index, element)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
 </summary>
 <p>
@@ -399,9 +452,8 @@ Simply selects the properties value of element dictionary.
 
 **Notes**
 
-This is the default value for the {node|edge}_property_mapping property.\
-Can be 'overwritten' by setting the {node|edge}_property_mapping property\
-with a function of the same signature.
+This is the default value for the {[node](#node_property_mapping_property)|edge}_property_mapping property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
@@ -422,14 +474,14 @@ In [4]: w.set_{node|edge}_property_mapping(custom_element_property_mapping)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_node_property_mapping"><code>
 def default_node_property_mapping(index, node)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for nodes.
 </summary>
 <p>
 
-**See default element property mapping.**
+**See [`default_element_property_mapping`](#default_element_property_mapping).**
 
 </p>
 </details>
