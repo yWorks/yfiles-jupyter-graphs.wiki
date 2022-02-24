@@ -332,13 +332,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > </p>
 &nbsp;
 
-> **`def del_name()`**<br>
-> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the _ property.
+> **`def del_node_property_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node property mapping property.
 > <p>
 > 
-> Remove a custom _ mapping.
+> Remove a custom node property mapping.
 > 
-> **All remaining _ specific mappings will be applied.**
+> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
