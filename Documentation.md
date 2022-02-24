@@ -1,13 +1,5 @@
 # Introduction
 
-[go to heading](#heading)
-
-<a name="heading">
-
-   My Heading
-
-</a>
-
 Welcome to the yfiles-jupyter-graphs documentation!
 
 # Main Widget
@@ -192,7 +184,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><code>node_label_mapping: callable</code><br>
+<details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
 <p>
@@ -203,7 +195,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > 
 > **Notes**
 > 
-> If no mapping is explicitly set, `default_node_label_mapping` is returned.
+> If no mapping is explicitly set, [`default_node_label_mapping`](#default_node_label_mapping) is returned.
 > 
 > **Returns**
 > | Name | Type | Description |
@@ -319,9 +311,9 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 
 
 <details>
-<summary><code>
+<summary><a name="default_element_label_mapping"><code>
 def default_element_label_mapping(index, element)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
 </summary>
 <p>
@@ -343,9 +335,8 @@ Then one of the following values (in descending priority) is used as label:
 
 **Notes**
 
-This is the default value for the {node|edge}_label_mapping property.\
-Can be 'overwritten' by setting the {node|edge}_label_mapping property\
-with a function of the same signature.
+This is the default value for the {[node](#node_label_mapping_property)|edge}_label_mapping property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
@@ -366,14 +357,14 @@ In [4]: w.set_{node|edge}_label_mapping(custom_element_label_mapping)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_node_label_mapping"><code>
 def default_node_label_mapping(index, node)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for nodes.
 </summary>
 <p>
 
-**See default element label mapping.**
+**See [`default_element_label_mapping`](#default_element_label_mapping).**
 </p>
 </details>
 
