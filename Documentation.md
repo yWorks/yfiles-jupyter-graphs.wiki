@@ -1,5 +1,13 @@
 # Introduction
 
+[go to heading](#heading)
+
+<a name="heading">
+
+   My Heading
+
+</a>
+
 Welcome to the yfiles-jupyter-graphs documentation!
 
 # Main Widget
