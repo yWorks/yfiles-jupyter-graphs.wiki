@@ -396,6 +396,59 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="node_color_mapping_property"><code>node_color_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+</summary>
+<p>
+
+> **`def get_node_color_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node color mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_node_color_mapping`](#default_node_color_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_color_mapping` | `callable` | A function that produces node colors. |
+> </p>
+&nbsp;
+
+> **`def set_node_color_mapping(node_color_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node color mapping property.
+> <p>
+> 
+> **All nodes specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_color_mapping` | `callable` | A function that produces node colors. It should have the same signature as `default_node_color_mapping` e.g. take in an index and node dictionary and return a string. |
+> 
+> **Examples**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_color_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_color_mapping(custom_node_color_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_node_color_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node color mapping property.
+> <p>
+> 
+> Remove a custom node color mapping.
+> 
+> **All remaining nodes specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 #### Methods
 
 <details><summary><code>
@@ -552,9 +605,9 @@ def default_edge_property_mapping(index, edge)
 </details>
 
 <details>
-<summary><code>
+<summary><a name="default_node_color_mapping"><code>
 def default_node_color_mapping(index, node)
-</code><br>
+</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for nodes.
 </summary>
 <p>
@@ -569,9 +622,8 @@ Provides constant value of '#17bebb' for all nodes.
 
 **Notes**
 
-This is the default value for the node_color_mapping property.\
-Can be 'overwritten' by setting the node_color_mapping property\
-with a function of the same signature.
+This is the default value for the [`node_color_mapping_property`](#node_color_mapping_property).\
+Can be 'overwritten' by setting the property with a function of the same signature.
 
 **Example**
 
