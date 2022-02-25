@@ -272,6 +272,45 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a id="sidebar_property"><code>sidebar: typing.Dict</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+</summary>
+<p>
+
+> **`def get_sidebar()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the sidebar traitlets property.
+> <p>
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `sidebar` | `typing.Dict` | Returned dict has keys enabled: bool and start_with: str, whereat first one indicates open or closed sidebar and second one indicates start panel on widget show. |
+> </p>
+&nbsp;
+
+> **`def set_sidebar(enabled, start_with)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the appearance of the sidebar in the widget.
+> <p>
+> 
+> Can be used to collapse sidebar or start with any panel.
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `enabled` | `bool` | Whether to open or collapse sidebar at widget startup. |
+> | `start_with` | `str` | The start panel identifier. Available are 'Neighborhood', 'Data', 'Search' and 'About' (the default). |
+> 
+> **Notes**
+>
+> This function acts as an alias for using GraphWidget.sidebar property.\
+> You can assign values by `w.sidebar = {'enabled': True, 'start_with': 'Search'}`\
+> or `w.set_sidebar(True, 'Search')`, both are equivalent.\
+> The short form `w.sidebar = True` sets only the enabled variable\
+> and resets the start_with back to the default.
+> </p>
+</p>
+</details>
+
 <details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
