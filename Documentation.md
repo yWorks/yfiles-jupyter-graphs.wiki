@@ -185,7 +185,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 
-<details><summary><a name="graph_layout_property"><code>graph_layout: typing.Dict</code></a><br>
+<details><summary id="graph_layout_property"><code>graph_layout: typing.Dict</code><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
 </summary>
 <p>
@@ -763,7 +763,7 @@ For more granular control use nodes and edges properties directly.
 <details><summary><code>
 def circular_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "circular".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "circular".
 </summary>
 <p>
 
@@ -775,7 +775,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def hierarchic_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "hierarchic".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "hierarchic".
 </summary>
 <p>
 
@@ -787,7 +787,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def organic_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "organic".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "organic".
 </summary>
 <p>
 
@@ -799,7 +799,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def orthogonal_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "orthogonal".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "orthogonal".
 </summary>
 <p>
 
@@ -811,7 +811,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def radial_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "radial".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "radial".
 </summary>
 <p>
 
@@ -823,7 +823,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def tree_layout()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "tree".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "tree".
 </summary>
 <p>
 
@@ -835,7 +835,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def orthogonal_edge_router()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "orthogonal_edge_router".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "orthogonal_edge_router".
 </summary>
 <p>
 
@@ -847,7 +847,7 @@ for more details about this specific algorithm.
 <details><summary><code>
 def organic_edge_router()
 </code><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "organic_edge_router".
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="#graph_layout_property">graph_layout</a> = "organic_edge_router".
 </summary>
 <p>
 
