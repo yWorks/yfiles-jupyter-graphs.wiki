@@ -409,7 +409,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. It should have the same signature as `default_node_property_mapping` e.g. take in an index and node dictionary and return a dictionary. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -462,7 +462,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. It should have the same signature as `default_edge_property_mapping` e.g. take in an index and edge dictionary and return a dictionary. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -515,7 +515,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `node_color_mapping` | `callable` | A function that produces node colors. It should have the same signature as `default_node_color_mapping` e.g. take in an index and node dictionary and return a string. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -568,7 +568,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `edge_color_mapping` | `callable` | A function that produces edge colors. It should have the same signature as `default_edge_color_mapping` e.g. take in an index and edge dictionary and return a string. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -621,7 +621,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `node_scale_factor_mapping` | `callable` | A function that produces node scale factors. It should have the same signature as `default_node_scale_factor_mapping` e.g. take in an index and node dictionary and return a positive float. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -674,9 +674,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. It should have the same signature as `default_edge_thickness_factor_mapping` e.g. take in an index and edge dictionary and return a positive float. |
 > 
-> **Examples**
+> **Example**
 > ```Python
-> 
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_edge_thickness_factor_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping)
 > ```
 > </p>
 &nbsp;
@@ -723,7 +727,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `directed_mapping` | `callable` | A function that produces edge directions. It should have the same signature as `default_directed_mapping` e.g. take in an index and edge dictionary and return a boolean value. |
 > 
-> **Examples**
+> **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -781,7 +785,7 @@ See [graph importers](#graph_importers) for object specific transformation detai
 | ----------- | ----------- | ----------- |
 | `graph` | `networkx.{Multi}{Di}Graph \| graph_tool.Graph \| igraph.Graph \| pygraphviz.AGraph` | The graph data structure. |
 
-**Examples**
+**Example**
 ```Python
 In [1]: from networkx import florentine_families_graph
 In [2]: from yfiles_jupyter_graphs import GraphWidget
