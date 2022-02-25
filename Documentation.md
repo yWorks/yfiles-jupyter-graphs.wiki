@@ -233,6 +233,45 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a id="neighborhood_property"><code>neighborhood: typing.Dict</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+</summary>
+<p>
+
+> **`def get_neighborhood()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the neighborhood traitlets property.
+> <p>
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `neighborhood` | `typing.Dict` | Returned dict has keys max_distance: int and selected_nodes: list, a list of node ids. |
+> </p>
+&nbsp;
+
+> **`def set_neighborhood(max_distance, selected_nodes)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the neighborhood view in the widget.
+> <p>
+> 
+> The number of hops and focused nodes can be chosen.
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `max_distance` | `int` | Set the maximum distance between selected and included nodes. If there are multiple paths to one (or multiple) selected nodes, the smallest path length is considered for this threshold. |
+> | `selected_nodes` | `typing.List`, optional | Choose a list of node ids that are highlighted in both main and neighborhood component. They act as starting points for neighborhood calculation. |
+> 
+> **Notes**
+>
+> This function acts as an alias for using GraphWidget.neighborhood property.\
+> You can assign values by w.neighborhood = {'max_distance': 2, 'selected_nodes':[2]}\
+> or w.set_neighborhood(2, [2]), both are equivalent.\
+> The short form w.neighborhood = 3 sets only the max_distance variable\
+> and resets the selected nodes.
+> </p>
+</p>
+</details>
+
 <details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
