@@ -311,6 +311,37 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a id="overview_property"><code>overview: bool</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flag
+</summary>
+<p>
+
+> **`def get_overview()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the overview traitlets property.
+> <p>
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `overview` | `bool` | Indicates open or closed overview state. A value of None means that a specific behaviour based on widget layout is followed. |
+> </p>
+&nbsp;
+
+> **`def set_overview(enabled)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the appearance of the overview component in the widget.
+> <p>
+> 
+> Can be used to force open overview in case of a small widget layout or\
+> force collapsed overview in case of large widget layout.
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `enabled` | `bool` | Whether to open or collapse overview at widget startup. |
+> </p>
+</p>
+</details>
+
 <details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
 </summary>
