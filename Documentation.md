@@ -185,7 +185,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 
-<details><summary><code id="graph_layout_property">graph_layout: typing.Dict</code><br>
+<details><summary><a id="graph_layout_property"><code>graph_layout: typing.Dict</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
 </summary>
 <p>
