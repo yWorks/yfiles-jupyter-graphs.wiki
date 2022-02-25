@@ -779,7 +779,7 @@ See [graph importers](#graph_importers) for object specific transformation detai
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| graph | `networkx.{Multi}{Di}Graph \| graph_tool.Graph \| igraph.Graph \| pygraphviz.AGraph` | The graph data structure. |
+| `graph` | `networkx.{Multi}{Di}Graph \| graph_tool.Graph \| igraph.Graph \| pygraphviz.AGraph` | The graph data structure. |
 
 **Examples**
 ```Python
@@ -915,8 +915,8 @@ Then one of the following values (in descending priority) is used as label:
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in corresponding nodes or edges list. |
-| element | typing.Dict | Can be both node or edge. |
+| `index` | `int` | Position in corresponding nodes or edges list. |
+| `element` | `typing.Dict` | Can be both node or edge. |
 
 **Notes**
 
@@ -937,7 +937,7 @@ In [4]: w.set_{node|edge}_label_mapping(custom_element_label_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| label| str | The node or edge label. |
+| `label` | `str` | The node or edge label. |
 </p>
 </details>
 
@@ -979,8 +979,8 @@ Simply selects the properties value of element dictionary.
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in corresponding nodes or edges list. |
-| element | typing.Dict | Can be both node or edge. |
+| `index` | `int` | Position in corresponding nodes or edges list. |
+| `element` | `typing.Dict` | Can be both node or edge. |
 
 **Notes**
 
@@ -1001,7 +1001,7 @@ In [4]: w.set_{node|edge}_property_mapping(custom_element_property_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| properties | typing.Dict | The node or edge properties. |
+| `properties` | `typing.Dict` | The node or edge properties. |
 </p>
 </details>
 
@@ -1044,8 +1044,8 @@ Provides constant value of '#17bebb' for all nodes.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in nodes list. |
-| node | typing.Dict | |
+| `index` | `int` | Position in nodes list. |
+| `node` | `typing.Dict` | |
 
 **Notes**
 
@@ -1066,7 +1066,7 @@ In [4]: w.set_node_color_mapping(custom_node_color_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| color | str | CSS color value. |
+| `color` | `str` | CSS color value. |
 
 **References**
 
@@ -1090,8 +1090,8 @@ Provides constant value of '#094c4b' for all edges.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in edges list. |
-| edge | typing.Dict | |
+| `index` | `int` | Position in edges list. |
+| `edge` | `typing.Dict` | |
 
 **Notes**
 
@@ -1112,7 +1112,7 @@ In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| color | str | CSS color value. |
+| `color` | `str` | CSS color value. |
 
 **References**
 
@@ -1136,8 +1136,8 @@ Provides constant value of 1.0 for all nodes.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in nodes list. |
-| node | typing.Dict | |
+| `index` | `int` | Position in nodes list. |
+| `node` | `typing.Dict` | |
 
 **Notes**
 
@@ -1157,7 +1157,7 @@ In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
 **Returns**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| node_scale_factor | float | Positive scale factor. |
+| `node_scale_factor` | `float` | Positive scale factor. |
 </p>
 </details>
 
@@ -1174,8 +1174,8 @@ Provides constant value of 1.0 for all edges.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in edges list. |
-| edge | typing.Dict | |
+| `index` | `int` | Position in edges list. |
+| `edge` | `typing.Dict` | |
 
 **Notes**
 
@@ -1195,7 +1195,7 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 **Returns**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| edge_thickness_factor | float | Positive thickness factor. |
+| `edge_thickness_factor` | `float` | Positive thickness factor. |
 </p>
 </details>
 
@@ -1212,8 +1212,8 @@ Uses the graph wide directed attribute for all edges.
 **Parameters**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| index | int | Position in edges list. |
-| edge | typing.Dict | |
+| `index` | `int` | Position in edges list. |
+| `edge` | `typing.Dict` | |
 
 **Notes**
 
@@ -1233,7 +1233,7 @@ In [4]: w.set_directed_mapping(custom_directed_mapping)
 **Returns**
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| directed | bool | Whether the edge is directed or not. |
+| `directed` | `bool` | Whether the edge is directed or not. |
 </p>
 </details>
 
