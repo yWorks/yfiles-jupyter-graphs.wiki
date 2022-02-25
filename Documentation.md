@@ -222,9 +222,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **Notes**
 > 
 > This function acts as an alias for using GraphWidget.graph_layout property\
-> e.g. `w.graph_layout = {'algorithm': algorithm_string}` has the same effect\
-> as using `w.set_graph_layout(algorithm_string)`.\
-> This is motivated by the problems of providing docstrings for traitlets.\
+> e.g. w.graph_layout = 'organic' has the same effect as using w.set_graph_layout('organic').\
+> Setting w.graph_layout = {'algorithm': 'organic', 'options': {}} works as well,\
+> which corresponds to using value given through the associated getter.\
 > As the name suggests the edge routers change behaviour of edges.\
 > Thus for best results apply one other layout before one of the routers.
 > 
