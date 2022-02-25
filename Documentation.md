@@ -760,6 +760,102 @@ For more granular control use nodes and edges properties directly.
 </p>
 </details>
 
+<details><summary><code>
+def circular_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "circular".
+</summary>
+<p>
+
+See [yFiles circular layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-circular)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def hierarchic_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "hierarchic".
+</summary>
+<p>
+
+See [yFiles hierarchic layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-hierarchical)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def organic_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "organic".
+</summary>
+<p>
+
+See [yFiles organic layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-organic)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def orthogonal_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "orthogonal".
+</summary>
+<p>
+
+See [yFiles orthogonal layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-orthogonal)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def radial_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "radial".
+</summary>
+<p>
+
+See [yFiles radial layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-radial)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def tree_layout()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "tree".
+</summary>
+<p>
+
+See [yFiles tree layout guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-tree)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def orthogonal_edge_router()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "orthogonal_edge_router".
+</summary>
+<p>
+
+See [yFiles orthogonal edge router guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-polyline_router)
+for more details about this specific algorithm.
+</p>
+</details>
+
+<details><summary><code>
+def organic_edge_router()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Alias for GraphWidget.<a href="graph_layout_property">graph_layout</a> = "organic_edge_router".
+</summary>
+<p>
+
+See [yFiles organic edge router guide](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#layout_styles-organic_router)
+for more details about this specific algorithm.
+</p>
+</details>
+
 <details>
 <summary><a name="default_element_label_mapping"><code>
 def default_element_label_mapping(index, element)
