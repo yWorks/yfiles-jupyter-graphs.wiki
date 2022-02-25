@@ -217,13 +217,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `algorithm` | `str` | Specify graph layout (or edge router) algorithm. Available algorithms are: ["circular", "hierarchic", "organic", "orthogonal", "radial", "tree", "orthogonal_edge_router", "organic_edge_router"] |
-> | `**kwargs` | `dict`, optional | Extra arguments to `algorithm` configuration, currently ignored. |
+> | `**kwargs` | `typing.Dict` (optional) | Extra arguments to algorithm configuration, currently ignored. |
 > 
 > **Notes**
 > 
 > This function acts as an alias for using GraphWidget.graph_layout property\
-> e.g. w.graph_layout = 'organic' has the same effect as using w.set_graph_layout('organic').\
-> Setting w.graph_layout = {'algorithm': 'organic', 'options': {}} works as well,\
+> e.g. `w.graph_layout = 'organic'` has the same effect as using `w.set_graph_layout('organic')`.\
+> Setting `w.graph_layout = {'algorithm': 'organic', 'options': {}}` works as well,\
 > which corresponds to using value given through the associated getter.\
 > As the name suggests the edge routers change behaviour of edges.\
 > Thus for best results apply one other layout before one of the routers.
@@ -259,14 +259,14 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `max_distance` | `int` | Set the maximum distance between selected and included nodes. If there are multiple paths to one (or multiple) selected nodes, the smallest path length is considered for this threshold. |
-> | `selected_nodes` | `typing.List`, optional | Choose a list of node ids that are highlighted in both main and neighborhood component. They act as starting points for neighborhood calculation. |
+> | `selected_nodes` | `typing.List` (optional) | Choose a list of node ids that are highlighted in both main and neighborhood component. They act as starting points for neighborhood calculation. |
 > 
 > **Notes**
 >
 > This function acts as an alias for using GraphWidget.neighborhood property.\
-> You can assign values by w.neighborhood = {'max_distance': 2, 'selected_nodes':[2]}\
-> or w.set_neighborhood(2, [2]), both are equivalent.\
-> The short form w.neighborhood = 3 sets only the max_distance variable\
+> You can assign values by `w.neighborhood = {'max_distance': 2, 'selected_nodes':[2]}`\
+> or `w.set_neighborhood(2, [2])`, both are equivalent.\
+> The short form `w.neighborhood = 3` sets only the max_distance variable\
 > and resets the selected nodes.
 > </p>
 </p>
