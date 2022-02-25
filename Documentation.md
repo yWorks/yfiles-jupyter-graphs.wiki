@@ -38,7 +38,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 <details><summary><a name="nodes_property"><code>nodes: typing.List[typing.Dict]
 </code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure.
 </summary>
 <p>
 
@@ -93,7 +93,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 <details><summary><a name="edges_property"><code>edges: typing.List[typing.Dict]
 </code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure.
 </summary>
 <p>
 
@@ -143,7 +143,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="directed_property"><code>directed: bool</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flag
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Graph wide flag for edge type.
 </summary>
 <p>
 
@@ -186,7 +186,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 
 <details><summary><a id="graph_layout_property"><code>graph_layout: typing.Dict</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Choose an algorithm for positioning nodes and/or edges.
 </summary>
 <p>
 
@@ -234,7 +234,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a id="neighborhood_property"><code>neighborhood: typing.Dict</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Control neighborhood view component.
 </summary>
 <p>
 
@@ -273,7 +273,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a id="sidebar_property"><code>sidebar: typing.Dict</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Control sidebar component.
 </summary>
 <p>
 
@@ -312,7 +312,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a id="overview_property"><code>overview: bool</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Flag
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Control overview component.
 </summary>
 <p>
 
@@ -343,7 +343,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node label on a per node basis.
 </summary>
 <p>
 
@@ -396,7 +396,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="edge_label_mapping_property"><code>edge_label_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge label on a per edge basis.
 </summary>
 <p>
 
@@ -449,7 +449,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="node_property_mapping_property"><code>node_property_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node properties on a per node basis.
 </summary>
 <p>
 
@@ -502,7 +502,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="edge_property_mapping_property"><code>edge_property_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge properties on a per edge basis.
 </summary>
 <p>
 
@@ -555,7 +555,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="node_color_mapping_property"><code>node_color_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node color on a per node basis.
 </summary>
 <p>
 
@@ -608,7 +608,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="edge_color_mapping_property"><code>edge_color_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge color on a per edge basis.
 </summary>
 <p>
 
@@ -661,7 +661,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="node_scale_factor_mapping_property"><code>node_scale_factor_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node scale factor on a per node basis.
 </summary>
 <p>
 
@@ -714,7 +714,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="edge_thickness_factor_mapping_property"><code>edge_thickness_factor_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge thickness factor on a per edge basis.
 </summary>
 <p>
 
@@ -767,7 +767,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </details>
 
 <details><summary><a name="directed_mapping_property"><code>directed_mapping: callable</code></a><br>
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Mapping
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change if an edge is directed or not.
 </summary>
 <p>
 
