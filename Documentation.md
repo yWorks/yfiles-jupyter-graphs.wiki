@@ -832,7 +832,7 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
-| `widget_layout` | `ipywidgets.Layout` (optional) | Can be used to specify general widget appearance through css attributes. See references for details and a complete list of available keywords. |
+| `widget_layout` | `ipywidgets.Layout` (optional) | Can be used to specify general widget appearance through css attributes. See [references](#References) for a link to their documentation and available keywords. |
 | `overview_enabled` | `bool` (optional) | Enable graph overview component. Default behaviour depends on cell width. |
 | `context_start_with` | `str` (optional) | Specify context tab name to start with that tab opened. Default behaviour is open with *About* dialog. Use `None` to start with closed sidebar. Available are *Neighborhood*, *Data*, *Search* and *About*. |
 </p>
