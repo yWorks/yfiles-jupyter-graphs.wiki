@@ -225,8 +225,8 @@ Nodes and edges properties should be constructed recursively with basic python t
 > e.g. `w.graph_layout = 'organic'` has the same effect as using `w.set_graph_layout('organic')`.\
 > Setting `w.graph_layout = {'algorithm': 'organic', 'options': {}}` works as well,\
 > which corresponds to using value given through the associated getter.\
-> As the name suggests the edge routers change behaviour of edges.\
-> Thus for best results apply one other layout before one of the routers.
+> In case you want to use the edge routers\
+> you should set a custom node position mapping as well.
 > 
 > See [yFiles docs](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary) for more details about the algorithms.
 > </p>
@@ -766,6 +766,64 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a name="node_position_mapping_property"><code>node_position_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node position on a per node basis.
+</summary>
+<p>
+
+> **`def get_node_position_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node position mapping property.
+> <p>
+> 
+> **Notes**
+> 
+> If no mapping is explicitly set, [`default_node_position_mapping`](#default_node_position_mapping) is returned.
+> 
+> **Returns**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_position_mapping` | `callable` | A function that produces node positions. |
+> </p>
+&nbsp;
+
+> **`def set_node_position_mapping(node_position_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node position mapping property.
+> <p>
+> 
+> **All nodes specific mappings will be applied.**
+> 
+> **Parameters**
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_position_mapping` | `callable` | A function that produces node positions. It should have the same signature as `default_node_position_mapping` e.g. take in an index and node dictionary and return a float 2-tuple. |
+> 
+> Notes
+> -----
+> Only edge router algorithms consider node positions,\
+> all other algorithms calculate node positions themselves.
+>
+> **Example**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_position_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_position_mapping(custom_node_position_mapping)
+> ```
+> </p>
+&nbsp;
+
+> **`def del_node_position_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node position mapping property.
+> <p>
+> 
+> Remove a custom node position mapping.
+> 
+> **All remaining nodes specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 <details><summary><a name="directed_mapping_property"><code>directed_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change if an edge is directed or not.
 </summary>
@@ -1270,6 +1328,45 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edge_thickness_factor` | `float` | Positive thickness factor. |
+</p>
+</details>
+
+<details>
+<summary><a name="default_node_position_mapping"><code>
+def default_node_position_mapping(index, node)
+</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default position mapping for nodes.
+</summary>
+<p>
+
+Provides constant value of [0.0, 0.0] for all nodes.
+
+**Parameters**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| `index` | `int` | Position in nodes list. |
+| `node` | `typing.Dict` | |
+
+**Notes**
+
+This is the default value for the [`node_position_mapping`](#node_position_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_node_position_mapping(index: int, node: typing.Dict):
+         ...
+In [4]: w.set_node_position_mapping(custom_node_position_mapping)
+```
+
+**Returns**
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| `node_position` | `float 2-tuple` | Position in euclidian plane. |
+
 </p>
 </details>
 
