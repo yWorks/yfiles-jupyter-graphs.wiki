@@ -823,8 +823,8 @@ Nodes and edges properties should be constructed recursively with basic python t
 > | ----------- | ----------- | ----------- |
 > | `node_position_mapping` | `callable` | A function that produces node positions. It should have the same signature as `default_node_position_mapping` e.g. take in an index and node dictionary and return a float 2-tuple. |
 > 
-> Notes
-> -----
+> **Notes**
+> 
 > Only edge router algorithms consider node positions,\
 > all other algorithms calculate node positions themselves.
 >
