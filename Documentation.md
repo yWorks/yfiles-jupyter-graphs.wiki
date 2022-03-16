@@ -790,6 +790,70 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
+<details><summary><a id="node_type_mapping_property"><code>node_type_mapping: callable</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node type on a per node basis.
+</summary>
+<p>
+
+> **`def get_node_type_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node type mapping property.
+> <p>
+>
+> **Notes**
+>
+> If no mapping is explicitly set, [`default_node_type_mapping`](#default_node_type_mapping) is returned.
+>
+> **Returns**
+>
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_type_mapping` | `callable` | A function that produces node types. |
+> </p>
+&nbsp;
+
+> **`def set_node_type_mapping(node_type_mapping)`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node type mapping property.
+> <p>
+>
+> **All nodes specific mappings will be applied.**
+>
+> **Parameters**
+>
+> | Name | Type | Description |
+> | ----------- | ----------- | ----------- |
+> | `node_type_mapping` | `callable` | A function that produces node types. It should have the same signature as `default_node_type_mapping` e.g. take in an index and node dictionary and return a bool/int/float or str value. |
+>
+> **Notes**
+>
+> Node types give more information for some layout algorithms.
+>
+> **Example**
+> ```Python
+> In [1]: from yfiles_jupyter_graphs import GraphWidget
+> In [2]: w = GraphWidget()
+> In [3]: def custom_node_type_mapping(index: int, node: dict):
+>          ...
+> In [4]: w.set_node_type_mapping(custom_node_type_mapping)
+> ```
+>
+> **References**
+>
+> [Layout with Custom Node Types](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary#node_types)
+>
+> </p>
+&nbsp;
+
+> **`def del_node_type_mapping()`**<br>
+> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node type mapping property.
+> <p>
+>
+> Remove a custom node type mapping.
+>
+> **All remaining nodes specific mappings will be applied.**
+> </p>
+</p>
+</details>
+
 <details><summary><a id="node_position_mapping_property"><code>node_position_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node position on a per node basis.
 </summary>
@@ -1363,6 +1427,47 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edge_thickness_factor` | `float` | Positive thickness factor. |
+</p>
+</details>
+
+<details>
+<summary><a id="default_node_type_mapping"><code>
+def default_node_type_mapping(index, node)
+</code></a><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default type mapping for nodes.
+</summary>
+<p>
+
+Provides constant value of `None` for all nodes.
+
+**Parameters**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| `index` | `int` | Position in nodes list. |
+| `node` | `typing.Dict` | |
+
+**Notes**
+
+This is the default value for the [`node_type_mapping`](#node_type_mapping_property) property.\
+Can be 'overwritten' by setting the property with a function of the same signature.
+
+**Example**
+
+```Python
+In [1]: from yfiles_jupyter_graphs import GraphWidget
+In [2]: w = GraphWidget()
+In [3]: def custom_node_type_mapping(index: int, node: typing.Dict):
+         ...
+In [4]: w.set_node_type_mapping(custom_node_type_mapping)
+```
+
+**Returns**
+
+| Name | Type | Description |
+| ----------- | ----------- | ----------- |
+| `node_type` | `None` | Node Type. |
+
 </p>
 </details>
 
