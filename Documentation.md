@@ -201,6 +201,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > This is motivated by the problems of providing docstrings for traitlets.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `graph_layout` | `typing.Dict` | Returned dict has keys algorithm: str and options: dict, however options are empty because the algorithms use default settings from yFiles library. |
@@ -214,6 +215,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > Currently the algorithms use default settings from yFiles library.
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `algorithm` | `str` | Specify graph layout (or edge router) algorithm. Available algorithms are: ["circular", "hierarchic", "organic", "orthogonal", "radial", "tree", "orthogonal_edge_router", "organic_edge_router"] |
@@ -243,6 +245,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `neighborhood` | `typing.Dict` | Returned dict has keys max_distance: int and selected_nodes: list, a list of node ids. |
@@ -256,6 +259,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > The number of hops and focused nodes can be chosen.
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `max_distance` | `int` | Set the maximum distance between selected and included nodes. If there are multiple paths to one (or multiple) selected nodes, the smallest path length is considered for this threshold. |
@@ -282,6 +286,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `sidebar` | `typing.Dict` | Returned dict has keys enabled: bool and start_with: str, whereat first one indicates open or closed sidebar and second one indicates start panel on widget show. |
@@ -295,6 +300,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > Can be used to collapse sidebar or start with any panel.
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `enabled` | `bool` | Whether to open or collapse sidebar at widget startup. |
@@ -321,6 +327,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `overview` | `bool` | Indicates open or closed overview state. A value of None means that a specific behaviour based on widget layout is followed. |
@@ -335,6 +342,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > force collapsed overview in case of large widget layout.
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `enabled` | `bool` | Whether to open or collapse overview at widget startup. |
@@ -356,6 +364,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_node_label_mapping`](#default_node_label_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_label_mapping` | `callable` | A function that produces node labels. |
@@ -369,6 +378,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All nodes specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_label_mapping` | `callable` | A function that produces node labels. It should have the same signature as `default_node_label_mapping` e.g. take in an index and node dictionary and return a string.|
@@ -409,6 +419,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_edge_label_mapping`](#default_edge_label_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_label_mapping` | `callable` |  A function that produces edge labels.|
@@ -422,6 +433,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All edges specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_label_mapping` | `callable` | A function that produces edge labels. It should have the same signature as `default_edge_label_mapping` e.g. take in an index and edge dictionary and return a string. |
@@ -462,6 +474,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_node_property_mapping`](#default_node_property_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. |
@@ -475,6 +488,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All nodes specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. It should have the same signature as `default_node_property_mapping` e.g. take in an index and node dictionary and return a dictionary. |
@@ -515,6 +529,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_edge_property_mapping`](#default_edge_property_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. |
@@ -528,6 +543,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All edges specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. It should have the same signature as `default_edge_property_mapping` e.g. take in an index and edge dictionary and return a dictionary. |
@@ -568,6 +584,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_node_color_mapping`](#default_node_color_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_color_mapping` | `callable` | A function that produces node colors. |
@@ -581,6 +598,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All nodes specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_color_mapping` | `callable` | A function that produces node colors. It should have the same signature as `default_node_color_mapping` e.g. take in an index and node dictionary and return a string. |
@@ -621,6 +639,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_edge_color_mapping`](#default_edge_color_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_color_mapping` | `callable` | A function that produces edge colors. |
@@ -634,6 +653,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All edges specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_color_mapping` | `callable` | A function that produces edge colors. It should have the same signature as `default_edge_color_mapping` e.g. take in an index and edge dictionary and return a string. |
@@ -674,6 +694,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_node_scale_factor_mapping`](#default_node_scale_factor_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_scale_factor_mapping` | `callable` | A function that produces node scale factor. |
@@ -687,6 +708,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All nodes specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_scale_factor_mapping` | `callable` | A function that produces node scale factors. It should have the same signature as `default_node_scale_factor_mapping` e.g. take in an index and node dictionary and return a positive float. |
@@ -727,6 +749,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_edge_thickness_factor_mapping`](#default_edge_thickness_factor_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. |
@@ -740,6 +763,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All edges specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. It should have the same signature as `default_edge_thickness_factor_mapping` e.g. take in an index and edge dictionary and return a positive float. |
@@ -780,6 +804,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_node_position_mapping`](#default_node_position_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_position_mapping` | `callable` | A function that produces node positions. |
@@ -793,6 +818,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All nodes specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_position_mapping` | `callable` | A function that produces node positions. It should have the same signature as `default_node_position_mapping` e.g. take in an index and node dictionary and return a float 2-tuple. |
@@ -838,6 +864,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > If no mapping is explicitly set, [`default_directed_mapping`](#default_directed_mapping) is returned.
 > 
 > **Returns**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed_mapping` | `callable` | A function that produces edge directions. |
@@ -851,6 +878,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **All edges specific mappings will be applied.**
 > 
 > **Parameters**
+> 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed_mapping` | `callable` | A function that produces edge directions. It should have the same signature as `default_directed_mapping` e.g. take in an index and edge dictionary and return a boolean value. |
@@ -909,6 +937,7 @@ Afterwards all node and edge mappings are applied.\
 See [graph importers](#graph_importers) for object specific transformation details.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `graph` | `networkx.{Multi}{Di}Graph \| graph_tool.Graph \| igraph.Graph \| pygraphviz.AGraph` | The graph data structure. |
@@ -1174,6 +1203,7 @@ def default_node_color_mapping(index, node)
 Provides constant value of '#17bebb' for all nodes.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in nodes list. |
@@ -1220,6 +1250,7 @@ def default_edge_color_mapping(index, edge)
 Provides constant value of '#094c4b' for all edges.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in edges list. |
@@ -1266,6 +1297,7 @@ def default_node_scale_factor_mapping(index, node)
 Provides constant value of 1.0 for all nodes.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in nodes list. |
@@ -1287,6 +1319,7 @@ In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
 ```
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `node_scale_factor` | `float` | Positive scale factor. |
@@ -1304,6 +1337,7 @@ def default_edge_thickness_factor_mapping(index, edge)
 Provides constant value of 1.0 for all edges.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in edges list. |
@@ -1325,6 +1359,7 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 ```
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `edge_thickness_factor` | `float` | Positive thickness factor. |
@@ -1342,6 +1377,7 @@ def default_node_position_mapping(index, node)
 Provides constant value of [0.0, 0.0] for all nodes.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in nodes list. |
@@ -1363,6 +1399,7 @@ In [4]: w.set_node_position_mapping(custom_node_position_mapping)
 ```
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `node_position` | `float 2-tuple` | Position in euclidian plane. |
@@ -1381,6 +1418,7 @@ def default_directed_mapping(index, edge)
 Uses the graph wide directed attribute for all edges.
 
 **Parameters**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `index` | `int` | Position in edges list. |
@@ -1402,6 +1440,7 @@ In [4]: w.set_directed_mapping(custom_directed_mapping)
 ```
 
 **Returns**
+
 | Name | Type | Description |
 | ----------- | ----------- | ----------- |
 | `directed` | `bool` | Whether the edge is directed or not. |
