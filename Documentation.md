@@ -36,7 +36,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 
 #### Properties
 
-<details><summary><a name="nodes_property"><code>nodes: typing.List[typing.Dict]
+<details><summary><a id="nodes_property"><code>nodes: typing.List[typing.Dict]
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure.
 </summary>
@@ -90,7 +90,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="edges_property"><code>edges: typing.List[typing.Dict]
+<details><summary><a id="edges_property"><code>edges: typing.List[typing.Dict]
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data structure.
 </summary>
@@ -142,7 +142,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="directed_property"><code>directed: bool</code></a><br>
+<details><summary><a id="directed_property"><code>directed: bool</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Graph wide flag for edge type.
 </summary>
 <p>
@@ -350,7 +350,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
+<details><summary><a id="node_label_mapping_property"><code>node_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node label on a per node basis.
 </summary>
 <p>
@@ -405,7 +405,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="edge_label_mapping_property"><code>edge_label_mapping: callable</code></a><br>
+<details><summary><a id="edge_label_mapping_property"><code>edge_label_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge label on a per edge basis.
 </summary>
 <p>
@@ -460,7 +460,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="node_property_mapping_property"><code>node_property_mapping: callable</code></a><br>
+<details><summary><a id="node_property_mapping_property"><code>node_property_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node properties on a per node basis.
 </summary>
 <p>
@@ -515,7 +515,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="edge_property_mapping_property"><code>edge_property_mapping: callable</code></a><br>
+<details><summary><a id="edge_property_mapping_property"><code>edge_property_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge properties on a per edge basis.
 </summary>
 <p>
@@ -570,7 +570,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="node_color_mapping_property"><code>node_color_mapping: callable</code></a><br>
+<details><summary><a id="node_color_mapping_property"><code>node_color_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node color on a per node basis.
 </summary>
 <p>
@@ -625,7 +625,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="edge_color_mapping_property"><code>edge_color_mapping: callable</code></a><br>
+<details><summary><a id="edge_color_mapping_property"><code>edge_color_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge color on a per edge basis.
 </summary>
 <p>
@@ -680,7 +680,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="node_scale_factor_mapping_property"><code>node_scale_factor_mapping: callable</code></a><br>
+<details><summary><a id="node_scale_factor_mapping_property"><code>node_scale_factor_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node scale factor on a per node basis.
 </summary>
 <p>
@@ -735,7 +735,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="edge_thickness_factor_mapping_property"><code>edge_thickness_factor_mapping: callable</code></a><br>
+<details><summary><a id="edge_thickness_factor_mapping_property"><code>edge_thickness_factor_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of edge thickness factor on a per edge basis.
 </summary>
 <p>
@@ -790,7 +790,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="node_position_mapping_property"><code>node_position_mapping: callable</code></a><br>
+<details><summary><a id="node_position_mapping_property"><code>node_position_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change of node position on a per node basis.
 </summary>
 <p>
@@ -850,7 +850,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 </p>
 </details>
 
-<details><summary><a name="directed_mapping_property"><code>directed_mapping: callable</code></a><br>
+<details><summary><a id="directed_mapping_property"><code>directed_mapping: callable</code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Data dependent change if an edge is directed or not.
 </summary>
 <p>
@@ -924,7 +924,7 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 </p>
 </details>
 
-<details><summary><a name="import_graph_method"><code>
+<details><summary><a id="import_graph_method"><code>
 def import_graph(graph)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Import a graph object defined in an external module.
@@ -1057,7 +1057,7 @@ for more details about this specific algorithm.
 </details>
 
 <details>
-<summary><a name="default_element_label_mapping"><code>
+<summary><a id="default_element_label_mapping"><code>
 def default_element_label_mapping(index, element)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
@@ -1103,7 +1103,7 @@ In [4]: w.set_{node|edge}_label_mapping(custom_element_label_mapping)
 </details>
 
 <details>
-<summary><a name="default_node_label_mapping"><code>
+<summary><a id="default_node_label_mapping"><code>
 def default_node_label_mapping(index, node)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for nodes.
@@ -1115,7 +1115,7 @@ def default_node_label_mapping(index, node)
 </details>
 
 <details>
-<summary><a name="default_edge_label_mapping"><code>
+<summary><a id="default_edge_label_mapping"><code>
 def default_edge_label_mapping(index, edge)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default label mapping for edges.
@@ -1127,7 +1127,7 @@ def default_edge_label_mapping(index, edge)
 </details>
 
 <details>
-<summary><a name="default_element_property_mapping"><code>
+<summary><a id="default_element_property_mapping"><code>
 def default_element_property_mapping(index, element)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for graph elements.
@@ -1167,7 +1167,7 @@ In [4]: w.set_{node|edge}_property_mapping(custom_element_property_mapping)
 </details>
 
 <details>
-<summary><a name="default_node_property_mapping"><code>
+<summary><a id="default_node_property_mapping"><code>
 def default_node_property_mapping(index, node)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for nodes.
@@ -1180,7 +1180,7 @@ def default_node_property_mapping(index, node)
 </details>
 
 <details>
-<summary><a name="default_edge_property_mapping"><code>
+<summary><a id="default_edge_property_mapping"><code>
 def default_edge_property_mapping(index, edge)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default property mapping for edges.
@@ -1193,7 +1193,7 @@ def default_edge_property_mapping(index, edge)
 </details>
 
 <details>
-<summary><a name="default_node_color_mapping"><code>
+<summary><a id="default_node_color_mapping"><code>
 def default_node_color_mapping(index, node)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for nodes.
@@ -1240,7 +1240,7 @@ In [4]: w.set_node_color_mapping(custom_node_color_mapping)
 </details>
 
 <details>
-<summary><a name="default_edge_color_mapping"><code>
+<summary><a id="default_edge_color_mapping"><code>
 def default_edge_color_mapping(index, edge)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default color mapping for edges.
@@ -1287,7 +1287,7 @@ In [4]: w.set_edge_color_mapping(custom_edge_color_mapping)
 </details>
 
 <details>
-<summary><a name="default_node_scale_factor_mapping"><code>
+<summary><a id="default_node_scale_factor_mapping"><code>
 def default_node_scale_factor_mapping(index, node)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default scale factor mapping for nodes.
@@ -1327,7 +1327,7 @@ In [4]: w.set_node_scale_factor_mapping(custom_node_scale_factor_mapping)
 </details>
 
 <details>
-<summary><a name="default_edge_thickness_factor_mapping"><code>
+<summary><a id="default_edge_thickness_factor_mapping"><code>
 def default_edge_thickness_factor_mapping(index, edge)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default thickness factor mapping for edges.
@@ -1367,7 +1367,7 @@ In [4]: w.set_edge_thickness_factor_mapping(custom_edge_thickness_factor_mapping
 </details>
 
 <details>
-<summary><a name="default_node_position_mapping"><code>
+<summary><a id="default_node_position_mapping"><code>
 def default_node_position_mapping(index, node)
 </code></a><br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; The default position mapping for nodes.
@@ -1447,7 +1447,7 @@ In [4]: w.set_directed_mapping(custom_directed_mapping)
 </p>
 </details>
 
-# <a name="graph_importers">Graph Importers</a>
+# <a id="graph_importers">Graph Importers</a>
 
 Used by the [`GraphWidget.import_graph`](#import_graph_method) method.\
 Included here mainly for understanding features rather than showing how to use them directly.
