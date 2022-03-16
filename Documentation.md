@@ -63,8 +63,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the nodes traitlets property.
 > <p>
 > 
-> **All node specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -117,8 +115,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edges traitlets property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -167,8 +163,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_directed(directed)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed traitlets property.
 > <p>
-> 
-> **All edges specific mappings will be applied.**
 > 
 > **Parameters**
 > 
@@ -375,8 +369,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node label mapping property.
 > <p>
 > 
-> **All nodes specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -399,8 +391,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom node label mapping.
-> 
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -430,8 +420,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge label mapping property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -454,8 +442,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom edge label mapping.
-> 
-> **All remaining edges specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -485,14 +471,16 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node property mapping property.
 > <p>
 > 
-> **All nodes specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. It should have the same signature as `default_node_property_mapping` e.g. take in an index and node dictionary and return a dictionary. |
 > 
+> **Notes**
+>
+> Properties are changed inplace by this mapping.
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -509,8 +497,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom node property mapping.
-> 
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -540,14 +526,16 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge property mapping property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. It should have the same signature as `default_edge_property_mapping` e.g. take in an index and edge dictionary and return a dictionary. |
 > 
+> **Notes**
+>
+> Properties are changed inplace by this mapping.
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -564,8 +552,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom edge property mapping.
-> 
-> **All remaining edges specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -595,8 +581,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node color mapping property.
 > <p>
 > 
-> **All nodes specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -619,8 +603,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom node color mapping.
-> 
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -650,8 +632,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge color mapping property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -674,8 +654,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom edge color mapping.
-> 
-> **All remaining edges specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -705,8 +683,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node scale factor mapping property.
 > <p>
 > 
-> **All nodes specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -729,8 +705,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom node scale factor mapping.
-> 
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -760,8 +734,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge thickness factor mapping property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -784,8 +756,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom edge thickness factor mapping.
-> 
-> **All remaining edges specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -814,8 +784,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_type_mapping(node_type_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node type mapping property.
 > <p>
->
-> **All nodes specific mappings will be applied.**
 >
 > **Parameters**
 >
@@ -848,8 +816,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 >
 > Remove a custom node type mapping.
->
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -879,8 +845,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node position mapping property.
 > <p>
 > 
-> **All nodes specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -908,8 +872,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom node position mapping.
-> 
-> **All remaining nodes specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -939,8 +901,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed mapping property.
 > <p>
 > 
-> **All edges specific mappings will be applied.**
-> 
 > **Parameters**
 > 
 > | Name | Type | Description |
@@ -963,8 +923,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > <p>
 > 
 > Remove a custom directed mapping.
-> 
-> **All remaining edges specific mappings will be applied.**
 > </p>
 </p>
 </details>
@@ -988,6 +946,22 @@ def __init__(widget_layout = None, overview_enabled = None, context_start_with =
 </p>
 </details>
 
+<details><summary><code>
+def show()
+</code><br>
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Display widget in Jupyter.
+</summary>
+<p>
+
+Same as using single object reference in cell directly.
+
+**Notes**
+
+Mappings will only be applied shortly before showing the widget.
+
+</p>
+</details>
+
 <details><summary><a id="import_graph_method"><code>
 def import_graph(graph)
 </code></a><br>
@@ -997,7 +971,6 @@ def import_graph(graph)
 
 Sets the [`nodes`](#nodes_property), [`edges`](#edges_property) and [`directed`](#directed_property) traitlets properties \
 with information extracted from the graph object. \
-Afterwards all node and edge mappings are applied.\
 See [graph importers](#graph_importers) for object specific transformation details.
 
 **Parameters**
