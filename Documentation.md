@@ -87,7 +87,6 @@ Nodes and edges properties should be constructed recursively with basic python t
 > This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
 > This is motivated by the problems of providing docstrings for traitlets.
 > </p>
-> 
 </p>
 </details>
 
@@ -140,6 +139,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
 > This is motivated by the problems of providing docstrings for traitlets.
 > </p>
+</p>
 </details>
 
 <details><summary><a name="directed_property"><code>directed: bool</code></a><br>
