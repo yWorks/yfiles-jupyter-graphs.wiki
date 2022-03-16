@@ -50,9 +50,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
 > This is motivated by the problems of providing docstrings for traitlets.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `nodes` | `typing.List[typing.Dict]` | Each node has the keys `id: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) node mappings for details. |
@@ -62,15 +62,15 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_nodes(nodes)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the nodes traitlets property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `nodes` | `typing.List[typing.Dict]` | Each node should have the keys `id: int` and `properties: typing.Dict`. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
-> 
+>
 > **Example**
-> 
+>
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -79,9 +79,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 >             {'id': 1, 'properties': {'label': 'This is a second node.'}}
 >         ])
 > ```
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
 > This is motivated by the problems of providing docstrings for traitlets.
 > </p>
@@ -97,14 +97,14 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_edges()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edges traitlets property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
 > This is motivated by the problems of providing docstrings for traitlets.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edges` | `typing.List[typing.Dict]` | Each edge has the keys `id: int`, `start: int`, `end: int` and `properties: typing.Dict`. It might include keys that are not set directly, see (default) edge mappings for details. |
@@ -114,15 +114,15 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_edges(edges)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edges traitlets property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edges` | `typing.List[typing.Dict]` | Each edge should have the keys `id: int`, `start: int`, `end:int` and `properties: typing.Dict`. Ids for start and end should be among used node ids, otherwise the edge does not appear. Properties should be constructed recursively with basic python types, otherwise {de-}serializers will fail. |
-> 
+>
 > **Example**
-> 
+>
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
 > In [2]: w = GraphWidget()
@@ -131,7 +131,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >         ])
 > ```
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
 > This is motivated by the problems of providing docstrings for traitlets.
 > </p>
@@ -146,14 +146,14 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_directed()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the directed traitlets property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is true.\
 > This is motivated by the problems of providing docstrings for traitlets.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed` | `bool` | Whether the graph is interpreted as directed. |
@@ -163,15 +163,15 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_directed(directed)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed traitlets property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed` | `bool` | Whether the graph is interpreted as directed. |
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.\
 > This is motivated by the problems of providing docstrings for traitlets.
 > </p>
@@ -187,15 +187,15 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_graph_layout()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the graph layout traitlet property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.graph_layout property\
 > e.g. `w.graph_layout == w.get_graph_layout()` is true.\
 > This is motivated by the problems of providing docstrings for traitlets.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `graph_layout` | `typing.Dict` | Returned dict has keys algorithm: str and options: dict, however options are empty because the algorithms use default settings from yFiles library. |
@@ -205,25 +205,25 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_graph_layout(algorithm)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Choose graph layout.
 > <p>
-> 
+>
 > Currently the algorithms use default settings from yFiles library.
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `algorithm` | `str` | Specify graph layout (or edge router) algorithm. Available algorithms are: ["circular", "hierarchic", "organic", "orthogonal", "radial", "tree", "orthogonal_edge_router", "organic_edge_router"] |
 > | `**kwargs` | `typing.Dict` (optional) | Extra arguments to algorithm configuration, currently ignored. |
-> 
+>
 > **Notes**
-> 
+>
 > This function acts as an alias for using GraphWidget.graph_layout property\
 > e.g. `w.graph_layout = 'organic'` has the same effect as using `w.set_graph_layout('organic')`.\
 > Setting `w.graph_layout = {'algorithm': 'organic', 'options': {}}` works as well,\
 > which corresponds to using value given through the associated getter.\
 > In case you want to use the edge routers\
 > you should set a custom node position mapping as well.
-> 
+>
 > See [yFiles docs](https://docs.yworks.com/yfileshtml/#/dguide/layout-summary) for more details about the algorithms.
 > </p>
 </p>
@@ -237,9 +237,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_neighborhood()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the neighborhood traitlets property.
 > <p>
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `neighborhood` | `typing.Dict` | Returned dict has keys max_distance: int and selected_nodes: list, a list of node ids. |
@@ -249,16 +249,16 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_neighborhood(max_distance, selected_nodes)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the neighborhood view in the widget.
 > <p>
-> 
+>
 > The number of hops and focused nodes can be chosen.
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `max_distance` | `int` | Set the maximum distance between selected and included nodes. If there are multiple paths to one (or multiple) selected nodes, the smallest path length is considered for this threshold. |
 > | `selected_nodes` | `typing.List` (optional) | Choose a list of node ids that are highlighted in both main and neighborhood component. They act as starting points for neighborhood calculation. |
-> 
+>
 > **Notes**
 >
 > This function acts as an alias for using GraphWidget.neighborhood property.\
@@ -278,9 +278,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_sidebar()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the sidebar traitlets property.
 > <p>
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `sidebar` | `typing.Dict` | Returned dict has keys enabled: bool and start_with: str, whereat first one indicates open or closed sidebar and second one indicates start panel on widget show. |
@@ -290,16 +290,16 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_sidebar(enabled, start_with)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the appearance of the sidebar in the widget.
 > <p>
-> 
+>
 > Can be used to collapse sidebar or start with any panel.
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `enabled` | `bool` | Whether to open or collapse sidebar at widget startup. |
 > | `start_with` | `str` | The start panel identifier. Available are 'Neighborhood', 'Data', 'Search' and 'About' (the default). |
-> 
+>
 > **Notes**
 >
 > This function acts as an alias for using GraphWidget.sidebar property.\
@@ -319,9 +319,9 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_overview()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the overview traitlets property.
 > <p>
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `overview` | `bool` | Indicates open or closed overview state. A value of None means that a specific behaviour based on widget layout is followed. |
@@ -331,12 +331,12 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_overview(enabled)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Specify the appearance of the overview component in the widget.
 > <p>
-> 
+>
 > Can be used to force open overview in case of a small widget layout or\
 > force collapsed overview in case of large widget layout.
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `enabled` | `bool` | Whether to open or collapse overview at widget startup. |
@@ -352,13 +352,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_node_label_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node label mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_node_label_mapping`](#default_node_label_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_label_mapping` | `callable` | A function that produces node labels. |
@@ -368,13 +368,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_label_mapping(node_label_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node label mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_label_mapping` | `callable` | A function that produces node labels. It should have the same signature as `default_node_label_mapping` e.g. take in an index and node dictionary and return a string.|
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -389,7 +389,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_node_label_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the name property.
 > <p>
-> 
+>
 > Remove a custom node label mapping.
 > </p>
 </p>
@@ -403,13 +403,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_edge_label_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge label mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_edge_label_mapping`](#default_edge_label_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_label_mapping` | `callable` |  A function that produces edge labels.|
@@ -419,13 +419,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_edge_label_mapping(edge_label_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge label mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_label_mapping` | `callable` | A function that produces edge labels. It should have the same signature as `default_edge_label_mapping` e.g. take in an index and edge dictionary and return a string. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -440,7 +440,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_edge_label_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge label mapping property.
 > <p>
-> 
+>
 > Remove a custom edge label mapping.
 > </p>
 </p>
@@ -454,13 +454,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_node_property_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node property mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_node_property_mapping`](#default_node_property_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. |
@@ -470,13 +470,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_property_mapping(node_property_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node property mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_property_mapping` | `callable` | A function that produces node properties. It should have the same signature as `default_node_property_mapping` e.g. take in an index and node dictionary and return a dictionary. |
-> 
+>
 > **Notes**
 >
 > Properties are changed inplace by this mapping.
@@ -495,7 +495,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_node_property_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node property mapping property.
 > <p>
-> 
+>
 > Remove a custom node property mapping.
 > </p>
 </p>
@@ -509,13 +509,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_edge_property_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge property mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_edge_property_mapping`](#default_edge_property_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. |
@@ -525,13 +525,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_edge_property_mapping(edge_property_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge property mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_property_mapping` | `callable` | A function that produces edge properties. It should have the same signature as `default_edge_property_mapping` e.g. take in an index and edge dictionary and return a dictionary. |
-> 
+>
 > **Notes**
 >
 > Properties are changed inplace by this mapping.
@@ -550,7 +550,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_edge_property_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge property mapping property.
 > <p>
-> 
+>
 > Remove a custom edge property mapping.
 > </p>
 </p>
@@ -564,13 +564,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_node_color_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node color mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_node_color_mapping`](#default_node_color_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_color_mapping` | `callable` | A function that produces node colors. |
@@ -580,13 +580,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_color_mapping(node_color_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node color mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_color_mapping` | `callable` | A function that produces node colors. It should have the same signature as `default_node_color_mapping` e.g. take in an index and node dictionary and return a string. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -601,7 +601,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_node_color_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node color mapping property.
 > <p>
-> 
+>
 > Remove a custom node color mapping.
 > </p>
 </p>
@@ -615,13 +615,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_edge_color_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge color mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_edge_color_mapping`](#default_edge_color_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_color_mapping` | `callable` | A function that produces edge colors. |
@@ -631,13 +631,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_edge_color_mapping(edge_color_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge color mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_color_mapping` | `callable` | A function that produces edge colors. It should have the same signature as `default_edge_color_mapping` e.g. take in an index and edge dictionary and return a string. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -652,7 +652,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_edge_color_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge color mapping property.
 > <p>
-> 
+>
 > Remove a custom edge color mapping.
 > </p>
 </p>
@@ -666,13 +666,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_node_scale_factor_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node scale factor mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_node_scale_factor_mapping`](#default_node_scale_factor_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_scale_factor_mapping` | `callable` | A function that produces node scale factor. |
@@ -682,13 +682,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_scale_factor_mapping(node_scale_factor_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node scale factor mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_scale_factor_mapping` | `callable` | A function that produces node scale factors. It should have the same signature as `default_node_scale_factor_mapping` e.g. take in an index and node dictionary and return a positive float. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -703,7 +703,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_node_scale_factor_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node scale factor mapping property.
 > <p>
-> 
+>
 > Remove a custom node scale factor mapping.
 > </p>
 </p>
@@ -717,13 +717,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_edge_thickness_factor_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the edge thickness factor mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_edge_thickness_factor_mapping`](#default_edge_thickness_factor_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. |
@@ -733,13 +733,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_edge_thickness_factor_mapping(edge_thickness_factor_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the edge thickness factor mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `edge_thickness_factor_mapping` | `callable` | A function that produces edge thickness factors. It should have the same signature as `default_edge_thickness_factor_mapping` e.g. take in an index and edge dictionary and return a positive float. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -754,7 +754,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_edge_thickness_factor_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the edge thickness factor mapping property.
 > <p>
-> 
+>
 > Remove a custom edge thickness factor mapping.
 > </p>
 </p>
@@ -828,13 +828,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_node_position_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the node position mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_node_position_mapping`](#default_node_position_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_position_mapping` | `callable` | A function that produces node positions. |
@@ -844,15 +844,15 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_node_position_mapping(node_position_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the node position mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `node_position_mapping` | `callable` | A function that produces node positions. It should have the same signature as `default_node_position_mapping` e.g. take in an index and node dictionary and return a float 2-tuple. |
-> 
+>
 > **Notes**
-> 
+>
 > Only edge router algorithms consider node positions,\
 > all other algorithms calculate node positions themselves.
 >
@@ -870,7 +870,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_node_position_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the node position mapping property.
 > <p>
-> 
+>
 > Remove a custom node position mapping.
 > </p>
 </p>
@@ -884,13 +884,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def get_directed_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Getter for the directed mapping property.
 > <p>
-> 
+>
 > **Notes**
-> 
+>
 > If no mapping is explicitly set, [`default_directed_mapping`](#default_directed_mapping) is returned.
-> 
+>
 > **Returns**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed_mapping` | `callable` | A function that produces edge directions. |
@@ -900,13 +900,13 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def set_directed_mapping(directed_mapping)`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Setter for the directed mapping property.
 > <p>
-> 
+>
 > **Parameters**
-> 
+>
 > | Name | Type | Description |
 > | ----------- | ----------- | ----------- |
 > | `directed_mapping` | `callable` | A function that produces edge directions. It should have the same signature as `default_directed_mapping` e.g. take in an index and edge dictionary and return a boolean value. |
-> 
+>
 > **Example**
 > ```Python
 > In [1]: from yfiles_jupyter_graphs import GraphWidget
@@ -921,7 +921,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **`def del_directed_mapping()`**<br>
 > &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Deleter for the directed mapping property.
 > <p>
-> 
+>
 > Remove a custom directed mapping.
 > </p>
 </p>
