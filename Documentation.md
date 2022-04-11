@@ -15,10 +15,9 @@ To be used in jupyter-notebook or jupyter-lab.
 #### Example
 
 ```Python
-In [1]: from yfiles_jupyter_graphs import GraphWidget
-In [2]: w = GraphWidget()
-In [3]: w
-Out[3]: ...
+from yfiles_jupyter_graphs import GraphWidget
+w = GraphWidget()
+w.show()
 ```
 
 See notebooks for more examples.
@@ -26,13 +25,6 @@ See notebooks for more examples.
 #### Notes
 
 Nodes and edges properties should be constructed recursively with basic python types otherwise {de-}serializers will fail.
-
-#### References
-
-[ipywidgets docs](https://ipywidgets.readthedocs.io/en/stable/index.html)\
-[ipywidgets styling docs](https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Styling.html)\
-[ipywidgets layout class](https://github.com/jupyter-widgets/ipywidgets/blob/master/python/ipywidgets/ipywidgets/widgets/widget_layout.py)\
-[ipywidgets docs custom serialization](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Low%20Level.html#Custom-serialization-and-de-serialization-on-the-JavaScript-side)
 
 #### Properties
 
@@ -48,8 +40,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes == w.get_nodes()`.
 >
 > **Returns**
 >
@@ -82,8 +73,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.nodes property e.g. `w.nodes = [{...}]` has the same effect as using `w.set_nodes([{...}])`.
 > </p>
 </p>
 </details>
@@ -100,8 +90,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is true.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges == w.get_edges()` is `true`.
 >
 > **Returns**
 >
@@ -132,8 +121,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > ```
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.edges property e.g. `w.edges = [{...}]` has the same effect as using `w.set_edges([{...}])`.
 > </p>
 </p>
 </details>
@@ -149,8 +137,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is true.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed == w.get_directed()` is `true`.
 >
 > **Returns**
 >
@@ -172,8 +159,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 >
 > **Notes**
 >
-> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> This function acts as an alias for using GraphWidget.directed property e.g. `w.directed = x` has the same effect as using `w.set_directed(x)`.
 > </p>
 </p>
 </details>
@@ -191,8 +177,7 @@ Nodes and edges properties should be constructed recursively with basic python t
 > **Notes**
 >
 > This function acts as an alias for using GraphWidget.graph_layout property\
-> e.g. `w.graph_layout == w.get_graph_layout()` is true.\
-> This is motivated by the problems of providing docstrings for traitlets.
+> e.g. `w.graph_layout == w.get_graph_layout()` is `true`.
 >
 > **Returns**
 >
